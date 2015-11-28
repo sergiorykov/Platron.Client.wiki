@@ -1,3 +1,1 @@
-# Documentation
-
-http://platronclient.readthedocs.org/en/latest
+Documentation is here http://platronclient.readthedocs.org/en/latest
